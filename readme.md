@@ -193,7 +193,7 @@ index.html?scene=peak    jumps straight to her name in lights (tap once to roll)
 Other scenes: dark, record, projector, cake, peak, card, curtain
 Quick checks: ?fast=1 (4x speed), ?name=Jose, ?photos=0, ?age=24, ?lines=5, ?audio=0
 Testing the mic? Some browsers only allow it from a web address, not a double-clicked file:
-run  python3 -m http.server  in this folder and open http://localhost:8000/?preview
+run  npm run dev  in this folder and open http://localhost:8081/index.html?preview
 ```
 
 </details>
