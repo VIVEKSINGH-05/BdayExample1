@@ -37,6 +37,7 @@ window.BDAY_CONFIG = {
   // Testing? Open index.html?preview to skip the lock.
   locale: "en-US", // how dates are written: "en-US", "en-GB", "id-ID", ...
   clock: "12h", // "12h" shows 12:03 AM, "24h" shows 00:03
+  staticTime: true, // show 12:00 AM in the story instead of the current time
 
   /* ---------- 4. The cake -------------------------------------------------- */
   age: null, // optional. A number like 24 puts number candles "2" and "4"

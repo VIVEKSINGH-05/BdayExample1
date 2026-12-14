@@ -98,7 +98,7 @@
     if (!BDAY.ui.fill(R.slug, 'dark.slug', { time: U().fmtTime(now) }, { time: 'time' })) return;
     R.slug.hidden = false;
     var t = R.slug.querySelector('time');
-    if (t) t.setAttribute('datetime', pad(now.getHours()) + ':' + pad(now.getMinutes()));
+    if (t) t.setAttribute('datetime', BDAY.cfg.staticTime ? '00:00' : pad(now.getHours()) + ':' + pad(now.getMinutes()));
   }
   function fillOpen() { fillSlug(); put(R.lead, leadKey()); put(R.line, 'dark.line'); }
   function fillLock() {
@@ -206,6 +206,7 @@
   /* ---- ready: the live slugline, the idle hint; nothing else runs (the perf probe measures now) ---- */
   function minuteClock(ctx) {
     if (S.minute) ctx.cancel(S.minute);
+    if (BDAY.cfg.staticTime) return;
     var n = U().now(), ms = 60000 - (n.getSeconds() * 1000 + n.getMilliseconds()) + 40;
     S.minute = ctx.after(ms / BDAY.clock.scale, function () {
       S.minute = 0;

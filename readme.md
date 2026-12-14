@@ -180,6 +180,7 @@ Instagram works too: "https://ig.me/m/yourusername"
 config.js, part 9 ("ui"). Every word on the screen is there.
 Change the words but keep the {curly} ones, they are filled in for you.
 Set locale (for example "id-ID") and clock ("24h") so dates and times match.
+Set staticTime: true in config.js to keep every story timestamp at 12:00 AM.
 ```
 
 </details>

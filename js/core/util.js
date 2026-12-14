@@ -193,7 +193,10 @@
   BDAY.util = {
     el: el, svg: svg, animate: animate, EASE: EASE, token: token, clamp: clamp, lerp: lerp, rng: rng,
     now: now, parseDate: parseDate, graphemes: graphemes,
-    fmtTime: function (d) { return fmt('time', d); },
+    fmtTime: function (d) {
+      if (BDAY.cfg && BDAY.cfg.staticTime) d = new Date(2000, 0, 1, 0, 0, 0);
+      return fmt('time', d);
+    },
     fmtDate: function (d) { return fmt('date', d); },
     vibrate: vibrate, debounce: debounce, once: once, fault: fault,
     sleep: function (ms) { return BDAY.clock.wait(ms); },
