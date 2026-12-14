@@ -1,14 +1,14 @@
 # ⭐⭐ Give a star if you are helped by this repo 🙏⭐⭐
 # Happy Birthday
 
-Adapted by [VIVEKSINGH-55](https://github.com/VIVEKSINGH-55) for a personal birthday site. Based on the original [Birthday Website by Shizu-ka](https://github.com/Shizu-ka/Birthday-Website). The source project states that it is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/); this adaptation is for non-commercial use and retains that attribution.
+Adapted by [VIVEKSINGH-05](https://github.com/VIVEKSINGH-05) for a personal birthday site. Based on the original [Birthday Website by Shizu-ka](https://github.com/Shizu-ka/Birthday-Website). The source project states that it is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/); this adaptation is for non-commercial use and retains that attribution.
 
 <img width="1440" height="900" alt="preview" src="assets/images/preview-v3.jpg" />
 
 
 ## A Happy Birthday surprise in HTML5, CSS3 and JavaScript.
 
-Planned GitHub Pages URL: https://VIVEKSINGH-55.github.io/birthday-website/ (available after deployment)
+Planned GitHub Pages URL: https://VIVEKSINGH-05.github.io/BdayExample/ (available after deployment)
 
 Technology Used: HTML5 CSS3 JavaScript (no jQuery, no Bootstrap, nothing to install)
 
@@ -226,7 +226,7 @@ or a backtick inside your message.
 ```
 Change config.js, then push this repository to your GitHub account. For GitHub Pages,
 open Settings > Pages, choose Deploy from a branch, select main and / (root), then save.
-After deployment, the site is at https://VIVEKSINGH-55.github.io/birthday-website/.
+After deployment, the site is at https://VIVEKSINGH-05.github.io/BdayExample/.
 The link preview says "A surprise for you", so nothing gets spoiled
 (want other words? change <title> and the description lines near the top of index.html).
 Then send it at midnight 😉 It's made for phones, and sound on is best.
