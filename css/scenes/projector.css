@@ -29,7 +29,7 @@
 .proj-frame--title::after{background:var(--proj-falloff);mix-blend-mode:normal}
 .proj-photo{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:contain;filter:var(--proj-sepia)}
 
-/* slide 0: STARRING, her portrait (≤ 68 % of the frame), her name, like an opening credit. It is light on the wall,
+/* slide 0: STARRING, her portrait (≤ 78 % of the frame), her name, like an opening credit. It is light on the wall,
    no mat and no ring: the lamp's warm hot spot behind the portrait, falling off to tungsten at the edges, and its
    edge is only the glow it throws on the wall. Its words are part of the projection, so STARRING is light too
    (Smoke would drop under 4.5:1 on the lit field) */
@@ -38,7 +38,7 @@
   background:radial-gradient(ellipse 72% 66% at 50% 46%, rgba(var(--rgb-wick), .32), rgba(var(--rgb-wick), .2) 45%, rgba(var(--rgb-tungsten), .15) 80%, rgba(var(--rgb-tungsten), .13) 100%);
   box-shadow:0 0 var(--sp-7) rgba(var(--rgb-tungsten), .24)}
 .proj-frame--title .proj-star{color:var(--c-wick)}
-.proj-portrait{flex:0 1 auto;min-height:0;width:auto;height:auto;max-width:88%;max-height:68%;object-fit:contain;filter:var(--proj-sepia)}
+.proj-portrait{flex:0 1 auto;min-height:0;width:auto;height:auto;max-width:92%;max-height:78%;object-fit:contain;filter:var(--proj-sepia)}
 .proj-name{max-width:100%;font:700 var(--step-2)/1.12 var(--font-script);letter-spacing:var(--track-caps);text-transform:uppercase;
   color:var(--c-wick);text-align:center;text-wrap:balance;overflow-wrap:anywhere}
 .proj-frame--bare .proj-name{font-size:var(--step-3)}   /* no portrait: the name is the picture */
