@@ -181,6 +181,7 @@
     }, 'en-US');
     out.clock = r.clock === '24h' ? '24h' : '12h';
     out.staticTime = r.staticTime === true;
+    out.staticDate = safe(function () { return str(r.staticDate).trim(); }, '');
     out.name = safe(function () { return str(p.name != null ? p.name : r.name).trim(); }, '');
     out.nickname = safe(function () { return str(r.nickname).trim(); }, '') || out.name;
     out.from = safe(function () { return str(p.from != null ? p.from : r.from).trim(); }, '');

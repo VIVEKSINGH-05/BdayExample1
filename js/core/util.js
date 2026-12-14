@@ -197,7 +197,7 @@
       if (BDAY.cfg && BDAY.cfg.staticTime) d = new Date(2000, 0, 1, 0, 0, 0);
       return fmt('time', d);
     },
-    fmtDate: function (d) { return fmt('date', d); },
+    fmtDate: function (d) { return BDAY.cfg && BDAY.cfg.staticDate ? BDAY.cfg.staticDate : fmt('date', d); },
     vibrate: vibrate, debounce: debounce, once: once, fault: fault,
     sleep: function (ms) { return BDAY.clock.wait(ms); },
     initEnv: initEnv

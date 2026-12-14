@@ -23,7 +23,7 @@ window.BDAY_CONFIG = {
   lights: "", // what the sign spells at the big moment.
   // "" = her name. Up to 20 letters; spaces allowed.
   // Examples: "BAABYY", "HBD BABY". Two words can wrap to two lines.
-  portrait: "assets/images/phhoto1.jpg", // her picture for the "Starring" slide. "" = none
+  portrait: "assets/images/photo11.jpg", // her picture for the "Starring" slide. "" = none
 
   /* ---------- 2. Who it's from -------------------------------------------- */
   from: "", // your name. "" = your name is never shown anywhere
@@ -38,6 +38,7 @@ window.BDAY_CONFIG = {
   locale: "en-US", // how dates are written: "en-US", "en-GB", "id-ID", ...
   clock: "12h", // "12h" shows 12:03 AM, "24h" shows 00:03
   staticTime: true, // show 12:00 AM in the story instead of the current time
+  staticDate: "17 December", // fixed date shown on the letter and closing slide
 
   /* ---------- 4. The cake -------------------------------------------------- */
   age: null, // optional. A number like 24 puts number candles "2" and "4"
@@ -52,7 +53,12 @@ window.BDAY_CONFIG = {
   // To remove a photo, delete its line.
   photos: [
     { src: "assets/images/photoo2.jpg", caption: "" },
-    { src: "assets/images/phhoto1.jpg", caption: "" },
+    { src: "assets/images/photo1.jpg", caption: "" },
+    { src: "assets/images/photo2.jpg", caption: "" },
+    { src: "assets/images/photo3.jpg", caption: "" },
+    { src: "assets/images/photo4.png", caption: "" },
+    { src: "assets/images/photo5.png", caption: "" },
+    { src: "assets/images/photo6.jpg", caption: "" },
     // { src: "assets/images/photo3.jpg", caption: "" },
   ],
 
@@ -75,67 +81,106 @@ window.BDAY_CONFIG = {
   // No empty lines at all? Then the lines are grouped into cards of about 3.
   // Every word is shown exactly as you type it.
   message: `
-Today is...
-as beautiful as other days
+Today is just another beautiful day...
+The sun is shining, the world is moving,
+and life is going on as usual.
 
-but you realize
-another year has gone
-in a blink of the eyes
+But wait...
 
-however
-Do you know..?
-today is just special
-so special to you
+Do you know what's different about today?
 
-that's why
-Let's make it...
-the best celebration ever
+Today, the world became a little more beautiful
+because someone as special as you was born. ❤️
 
-and let me share...
-a piece of happiness to you
-I made all this...
-as a birthday present to you
+Another year has passed,
+another chapter of your life has begun,
+and I hope this new chapter brings you
+more happiness, more laughter,
+and countless beautiful memories.
 
-I'm glad we met on zzz
-thanks for the friendship we made
-thanks for everything
+But today isn't just about growing older...
+It's about celebrating YOU.
 
-I wish you all the best
-May your life be at ease
-May all your wishes come true
+The person who deserves all the happiness
+this world has to offer.
 
-Remember
-your ambitions
-you live as a free bird...
-flying in the blue sky
+So, let's make this day unforgettable.
+Let me give you a little surprise,
+a little smile, and a tiny piece of my heart.
 
-Now things are different...
-real story of your life
-is just about to begin
-indeed..
+I made all of this just for you...
+not because it's perfect,
+but because you are worth every little effort.
 
-but...
-don't worry
+And honestly...
+I'm so glad our paths crossed.
+I'm grateful for every conversation,
+every laugh, every little moment,
+and the beautiful friendship we've created.
 
-because...
-God has your back
+Maybe you don't realize it,
+but your presence makes a difference.
 
-and
-this year will be better
-and I hope
-you'll find...
-happiness along the way
+I wish you a life full of beautiful surprises,
+dreams that turn into reality,
+and reasons to smile even on your hardest days.
 
-keep your spirit up
-enjoy every single moment...
-that you experience today
+May you always find the courage
+to chase your dreams,
+the strength to overcome every obstacle,
+and the freedom to fly like a little bird
+across the endless blue sky.
 
-fill it with your most beautiful smile
-and make it the best memory..
+Never stop believing in yourself.
+Never let the world dim your sparkle.
 
-lastly...
-I'd like to wish you one more time
-a very happy birthday babyy ❤️
+Remember...
+you have so many beautiful things waiting for you.
+Your story is still being written,
+and the best chapters may be just around the corner.
+
+There will be good days and difficult days,
+unexpected turns and new beginnings...
+
+But don't be afraid.
+
+Trust yourself.
+Trust the journey.
+And remember that God always has a beautiful plan.
+
+I hope this new year of your life
+brings you closer to everything you've ever wished for.
+
+I hope you laugh a little louder,
+smile a little brighter,
+love yourself a little more,
+and collect moments that make your heart feel full.
+
+And whenever life gets difficult,
+I hope you remember how special you are.
+
+So today...
+Forget your worries for a while.
+Wear your prettiest smile,
+enjoy every little moment,
+eat your favourite cake,
+make countless memories,
+and let happiness find its way to you.
+
+Because today is YOUR day, babyy! ❤️
+
+And lastly...
+
+If I could make just one wish for you,
+it would be that life always gives you
+a thousand reasons to smile.
+
+Happy Birthday, babyy! ❤️🎂
+
+Stay happy, stay crazy,
+and never stop being the beautiful person you are.
+
+With lots of love... ❤️
 `,
 
   /* ---------- 8. Analytics (optional) -------------------------------------- */
