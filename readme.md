@@ -8,7 +8,7 @@ Adapted by [VIVEKSINGH-05](https://github.com/VIVEKSINGH-05) for a personal birt
 
 ## A Happy Birthday surprise in HTML5, CSS3 and JavaScript.
 
-Planned GitHub Pages URL: https://VIVEKSINGH-05.github.io/BdayExample/ (available after deployment)
+Planned GitHub Pages URL: https://VIVEKSINGH-05.github.io/BdayExample1/ (available after deployment)
 
 Technology Used: HTML5 CSS3 JavaScript (no jQuery, no Bootstrap, nothing to install)
 
@@ -226,7 +226,7 @@ or a backtick inside your message.
 ```
 Change config.js, then push this repository to your GitHub account. For GitHub Pages,
 open Settings > Pages, choose Deploy from a branch, select main and / (root), then save.
-After deployment, the site is at https://VIVEKSINGH-05.github.io/BdayExample/.
+After deployment, the site is at https://VIVEKSINGH-05.github.io/BdayExample1/.
 The link preview says "A surprise for you", so nothing gets spoiled
 (want other words? change <title> and the description lines near the top of index.html).
 Then send it at midnight 😉 It's made for phones, and sound on is best.
