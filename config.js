@@ -182,6 +182,10 @@ Stay happy, stay crazy,
 and never stop being the beautiful person you are.
 
 With lots of love... ❤️
+
+Someone who wants to see you happy, always...
+  Your's truly,
+  Vivek Singh Bhadauriya ❤️
 `,
 
   /* ---------- 8. Analytics (optional) -------------------------------------- */
